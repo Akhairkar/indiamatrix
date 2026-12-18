@@ -36,10 +36,10 @@
         "geography_level": "country",
         "geography_id": "india",
         "year": 2025,
-        "value": 3956067115771.63,
+        "value": 3908963178796.46,
         "display": {
-          "en": "$3.96 trillion",
-          "hi": "$3.96 ट्रिलियन"
+          "en": "$3.91 trillion",
+          "hi": "$3.91 ट्रिलियन"
         },
         "source_id": "world-bank",
         "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IN",
